@@ -2,6 +2,8 @@
 
 Analyzed EHR data to study creatinine variation across age, gender, and race. Performed QA checks in R including missing values, outliers, and distribution validation. Conducted age–gender and race–age analyses, stored cleaned data in SQL Server, and built interactive Power BI dashboards for insights.
 
+Inspiration : Inspired by the growing impact of chronic kidney disease (CKD), this project explores how serum creatinine—a key indicator of kidney function—varies across age, gender, and race, with particular attention to older adults. The goal was to identify population-level patterns and groups that may show elevated risk based on creatinine levels alone. This work serves as a small prototype analysis, designed to build foundational insights rather than provide clinical conclusions. It can be extended further by incorporating additional CKD-related factors such as albumin, eGFR, comorbidities, and longitudinal trends for deeper clinical understanding.
+
 End-to-End Healthcare Data Pipeline Annotation
 
 Step 1: Uploading EHR Data into R
