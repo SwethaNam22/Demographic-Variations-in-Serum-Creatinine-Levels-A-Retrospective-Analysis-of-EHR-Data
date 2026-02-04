@@ -32,3 +32,5 @@ Relationships between tables were defined and optimized using Power BI’s data 
 
 Step 9: Measures & DAX Calculations
 Custom measures were created to compute KPIs and clinical metrics dynamically. These measures allowed flexible slicing, filtering, and real-time insights across dashboards.
+
+Step 10:Creating meaningful insights through the dashboards created and analysing them further .
