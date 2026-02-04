@@ -1,4 +1,4 @@
-# Demographic-Variations-in-Serum-Creatinine-Levels-A-Retrospective-Analysis-of-EHR-Data
+# Demographic Variations in-Serum Creatinine Levels-A Retrospective Analysis of EHR Data
 
 Analyzed EHR data to study creatinine variation across age, gender, and race. Performed QA checks in R including missing values, outliers, and distribution validation. Conducted age–gender and race–age analyses, stored cleaned data in SQL Server, and built interactive Power BI dashboards for insights.
 
